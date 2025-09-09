@@ -26,7 +26,7 @@ git commit -m "Initial commit: School violence RAG chatbot"
 
 ### 1.3 원격 리포지토리 연결
 ```bash
-git remote add origin https://github.com/YOUR_USERNAME/school-violence-rag-chatbot.git
+git remote add origin https://github.com/Seohyeoksu/school-violence-rag-chatbot.git
 git branch -M main
 git push -u origin main
 ```

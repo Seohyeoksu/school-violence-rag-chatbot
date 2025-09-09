@@ -13,9 +13,12 @@
     "optimize-chunks": "tsx scripts/optimize-chunks.ts"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.57.3",
     "@types/pdf-parse": "^1.1.5",
     "dotenv": "^17.2.2",
     "next": "15.5.2",
+    "openai": "^5.20.0",
+    "pdf-parse": "^1.1.1",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "tsx": "^4.20.5"

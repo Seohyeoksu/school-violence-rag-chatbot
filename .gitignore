@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# PDF files (don't commit PDF files to git)
+/pdfs/*.pdf
+
+# Scripts output
+/scripts/*.log
